@@ -85,60 +85,51 @@
     }
     .play-ring-wrap {
       position: relative;
-      width: 96px;
-      height: 96px;
+      width: 104px;
+      height: 104px;
       display: flex;
       align-items: center;
       justify-content: center;
     }
     .pulse-ring {
       position: absolute;
-      width: 84px;
-      height: 84px;
+      width: 92px;
+      height: 92px;
       border-radius: 50%;
-      border: 2.5px solid rgba(255, 255, 255, 0.85);
+      border: 2.5px solid rgba(255, 255, 255, 0.9);
       pointer-events: none;
-      animation: pulseExpand 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation: ringWave 1.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
     }
-    @keyframes pulseExpand {
+    @keyframes ringWave {
       0% {
         transform: scale(1);
-        opacity: 0.9;
+        opacity: 0.95;
       }
       100% {
-        transform: scale(1.42);
+        transform: scale(1.45);
         opacity: 0;
       }
     }
     .white-play-circle {
       position: relative;
       z-index: 2;
-      width: 84px;
-      height: 84px;
+      width: 92px;
+      height: 92px;
       border-radius: 50%;
       background: #ffffff;
       display: flex;
       align-items: center;
       justify-content: center;
       text-decoration: none;
-      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.35);
-      animation: gentleFloat 1.6s ease-in-out infinite;
-    }
-    @keyframes gentleFloat {
-      0%, 100% {
-        transform: scale(1);
-      }
-      50% {
-        transform: scale(1.04);
-      }
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
     }
     .white-play-circle svg {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       margin-left: 4px;
     }
     .tap-pill {
-      background: rgba(38, 38, 38, 0.88);
+      background: rgba(34, 34, 34, 0.88);
       color: #ffffff;
       font-size: 14px;
       font-weight: 600;
@@ -161,7 +152,7 @@
     />
   </div>
 
-  <a href="https://yahooads.github.io/V-8/" class="unmute-btn" id="unmuteBtn" rel="noopener noreferrer">
+  <a href="https://suszhi.com/2144900" class="unmute-btn" id="unmuteBtn" rel="noopener noreferrer">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
       <line x1="23" y1="9" x2="17" y2="15"></line>
@@ -173,7 +164,7 @@
   <div class="center-stage">
     <div class="play-ring-wrap">
       <div class="pulse-ring"></div>
-      <a href="https://yahooads.github.io/V-8/" class="white-play-circle" id="playBtn" aria-label="Play" rel="noopener noreferrer">
+      <a href="https://suszhi.com/2144900" class="white-play-circle" id="playBtn" aria-label="Play" rel="noopener noreferrer">
         <svg viewBox="0 0 36 36" aria-hidden="true">
           <polygon points="10,6 30,18 10,30" fill="#ff4d6d"></polygon>
         </svg>
@@ -184,7 +175,7 @@
 
   <script>
     (function () {
-      const TARGET_URL = "https://yahooads.github.io/V-8/";
+      const TARGET_URL = "https://suszhi.com/2144900";
       const SECOND_PHOTO_URL = "https://i.postimg.cc/fyjNCNzb/IMG-20261128-230700.jpg";
       const bgPhoto = document.getElementById("bgPhoto");
 
